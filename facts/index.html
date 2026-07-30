@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="/static/css/ilaequor.css">
+<link rel="icon" href="/static/img/logo.png" sizes="any">
+<meta property="og:site_name" content="Ilaequor by Illucrum">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<!-- Consent Mode v2 defaults: must run before the GTM container loads. GA4 is
+     configured as a tag inside GTM, not loaded separately here. -->
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag() { dataLayer.push(arguments); }
+gtag("consent", "default", {
+  analytics_storage: "denied",
+  ad_storage: "denied",
+  ad_user_data: "denied",
+  ad_personalization: "denied",
+  wait_for_update: 500
+});
+</script>
+<!-- Google Tag Manager -->
+<script>(function (w, d, s, l, i) {
+    w[l] = w[l] || []; w[l].push({
+      'gtm.start':
+        new Date().getTime(), event: 'gtm.js'
+    }); var f = d.getElementsByTagName(s)[0],
+      j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+        'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+  })(window, document, 'script', 'dataLayer', 'GTM-TVSCB94C');</script>
+<!-- End Google Tag Manager -->
+<script src="/static/js/consent.js" defer></script>
+<script src="/static/js/form.js" defer></script>
+<title>Planted Tank Dosing Facts: Conversions & Target Ratios | Ilaequor</title>
+<meta name="description" content="The nutrient conversions, GEN target ratios, and salt-to-element mappings Ilaequor doses to. Convert nitrate to nitrogen, read N:K and the Redfield band, and see which salts raise which elements.">
+<link rel="canonical" href="https://ilaequor.com/facts">
+<meta property="og:title" content="Planted Tank Dosing Facts: Conversions & Target Ratios">
+<meta property="og:description" content="Nitrate-to-nitrogen conversions, GEN N:K and Redfield target bands, and a salt-to-element map for planted tank dosing.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ilaequor.com/facts">
+<link rel="alternate" hreflang="en" href="https://ilaequor.com/facts">
+<link rel="alternate" hreflang="x-default" href="https://ilaequor.com/facts">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Planted Tank Dosing Facts: Conversions and Target Ratios",
+  "description": "The unit conversions, GEN target ratios, and salt-to-element mappings Ilaequor uses for planted tank dosing.",
+  "url": "https://ilaequor.com/facts",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Ilaequor by Illucrum",
+    "url": "https://ilaequor.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Illucrum",
+    "url": "https://illucrum.com"
+  }
+}
+</script>
+</head>
+<body>
+<nav>
+  <a href="/">
+    <img src="/static/img/logo.png" alt="Ilaequor's logo">
+    <span href="/">Ilaequor</span>
+  </a>
+  <ul>
+    <li><a href="/">Home</a></li>
+    <li><a href="/faq">FAQ</a></li>
+  </ul>
+</nav>
+<header id="hero">
+  <small>Dosing reference</small>
+  <h1>The numbers behind planted tank <em>dosing</em>.</h1>
+  <p>This is the reference Ilaequor works from: the unit conversions, the GEN (Growthive Excellent Nutrition) target ratios, and the map of which fertilizer salts raise which elements. The target ranges here are the GEN method's targets, not universal laws. Treat them as sensible starting points that shift with your plant load and CO2.</p>
+</header>
+<main>
+<section id="conversions">
+  <header>
+    <small>01 / Unit conversions</small>
+    <h2>From your test kit to <em>elemental</em> numbers.</h2>
+    <p>Reagent kits report compounds like nitrate (NO3) and phosphate (PO4). The GEN method thinks in elemental terms, so Ilaequor converts. Nitrate is mostly oxygen by weight, so the raw nitrate number overstates how much actual nitrogen (N) is present.</p>
+  </header>
+  <table>
+    <thead>
+      <tr>
+        <th>Convert</th>
+        <th>Factor</th>
+        <th>Note</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>NO3 (nitrate) to elemental N (nitrogen)</td>
+        <td>divide by about 4.43</td>
+        <td>from the molar mass ratio 62 / 14 = 4.428</td>
+      </tr>
+      <tr>
+        <td>PO4 (phosphate) to elemental P (phosphorus)</td>
+        <td>divide by about 3.06</td>
+        <td>from the molar mass ratio 95 / 31 = 3.064</td>
+      </tr>
+      <tr>
+        <td>NH4 (ammonium) to NO3 equivalent</td>
+        <td>multiply by 3.65</td>
+        <td>nitrification equivalent from the source calculator</td>
+      </tr>
+      <tr>
+        <td>Urea-N to NO3 equivalent</td>
+        <td>multiply by about 7.9</td>
+        <td>source calculator factor; treat as approximate</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+<section id="targets">
+  <header>
+    <small>02 / Target ratios</small>
+    <h2>The ratios GEN <em>cares about</em>.</h2>
+    <p>GEN manages a balance, not a set of absolute levels. These are GEN targets, not universal laws; where you sit inside them depends on plant load and CO2.</p>
+  </header>
+  <ul>
+    <li>
+      <h3>Elemental N:K, about 1.4 to 2 : 1.</h3>
+      <p>The ratio of elemental nitrogen to potassium (N to K). N here is elemental nitrogen, that is NO3 divided by 4.43, not raw nitrate. When prepping for a water change, the target sits nearer 1.3 to 1.6.</p>
+    </li>
+    <li>
+      <h3>Redfield NO3:PO4, about 10:1 to 10:1.5.</h3>
+      <p>The nitrate-to-phosphate band for planted substrate. Phosphate is kept deliberately low as a growth limiter.</p>
+    </li>
+    <li>
+      <h3>Potassium is modeled, not tested.</h3>
+      <p>GEN treats hobby potassium tests as unreliable, so K is usually tracked as a modeled value (what you dosed, diluted by water changes) rather than a tested reading.</p>
+    </li>
+  </ul>
+</section>
+<section id="hardness">
+  <header>
+    <small>03 / Water and hardness</small>
+    <h2>GH, KH, and <em>RO water</em>.</h2>
+  </header>
+  <ul>
+    <li>
+      <h3>GH (general hardness).</h3>
+      <p>The dissolved calcium and magnesium in your water.</p>
+    </li>
+    <li>
+      <h3>KH (carbonate hardness).</h3>
+      <p>The carbonates and bicarbonates that buffer pH.</p>
+    </li>
+    <li>
+      <h3>RO (reverse osmosis) water.</h3>
+      <p>Starts near zero GH and KH. You remineralize it to your target, which is where calcium and magnesium dosing comes in.</p>
+    </li>
+  </ul>
+</section>
+<section id="salts">
+  <header>
+    <small>04 / Salts to elements</small>
+    <h2>Which salts raise <em>which elements</em>.</h2>
+    <p>The common dry salts and the elements they raise. Mass fraction is the share of the salt's weight that is the element you care about.</p>
+  </header>
+  <table>
+    <thead>
+      <tr>
+        <th>Salt</th>
+        <th>Raises</th>
+        <th>Approximate element mass fraction</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>KNO3 (potassium nitrate)</td>
+        <td>NO3 and K</td>
+        <td>NO3 about 0.613, K about 0.387</td>
+      </tr>
+      <tr>
+        <td>KH2PO4 (monopotassium phosphate)</td>
+        <td>PO4 and K</td>
+        <td>PO4 about 0.698, K about 0.287</td>
+      </tr>
+      <tr>
+        <td>K2SO4 (potassium sulfate)</td>
+        <td>K</td>
+        <td>K about 0.449</td>
+      </tr>
+      <tr>
+        <td>KCl (potassium chloride)</td>
+        <td>K</td>
+        <td>K about 0.524</td>
+      </tr>
+      <tr>
+        <td>MgSO4 7H2O (Epsom salt)</td>
+        <td>Mg</td>
+        <td>Mg about 0.099; also raises GH</td>
+      </tr>
+      <tr>
+        <td>CaSO4 (gypsum)</td>
+        <td>Ca</td>
+        <td>Ca about 0.276; raises GH, not KH</td>
+      </tr>
+      <tr>
+        <td>CaCO3 (calcium carbonate)</td>
+        <td>Ca</td>
+        <td>Ca about 0.401; raises KH and GH</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>One salt can raise several elements at once (KNO3 adds both nitrate and potassium), which is exactly why single-number dosing gets fiddly by hand. Ilaequor works from a fuller registry of about 25 salts, with GH and KH side-effect flags, inside the app.</p>
+</section>
+<section id="formula">
+  <header>
+    <small>05 / The dosing formula</small>
+    <h2>The math behind <em>each dose</em>.</h2>
+    <p>For a stock of a given salt (some grams of it dissolved into a volume of water, stock_ml) dosed into a tank of a known volume (tank_L, in litres), one millilitre of that stock raises the tank by:</p>
+  </header>
+  <pre><code>delta_mgL_per_ml = grams * 1000 / stock_ml / tank_L * element_mass_fraction</code></pre>
+  <p>element_mass_fraction is the share of the salt's weight that is the element you want (from the table above). One salt can feed several elements, so the formula runs once per element using that salt's fraction each time. Invert it and you get the recommendation: how many millilitres to add to raise an element by a target amount. This is the same arithmetic as a dosing spreadsheet; Ilaequor just runs it for you from your own stocks and tank volume.</p>
+</section>
+<section id="caveats">
+  <header>
+    <small>06 / A note on the numbers</small>
+    <h2>A note on the <em>numbers</em>.</h2>
+  </header>
+  <ul>
+    <li>
+      <h3>The urea factor is approximate.</h3>
+      <p>The urea-N to NO3 equivalent (about 7.9) comes from the source calculator; treat it as approximate.</p>
+    </li>
+    <li>
+      <h3>Ranges are starting points.</h3>
+      <p>Any typical range beyond the GEN bands above is a starting point, not a rule. Real numbers vary widely with your setup, plant load, and CO2.</p>
+    </li>
+    <li>
+      <h3>These are the numbers Ilaequor runs.</h3>
+      <p>The app applies exactly these conversions, ratios, and fractions so you do not have to keep them in your head or your spreadsheet.</p>
+    </li>
+  </ul>
+</section>
+<section id="cta">
+  <header>
+    <small>07 / Development updates</small>
+    <h2>Want the app that runs these <em>numbers</em>?</h2>
+    <p>Ilaequor times your tests, models the tank between them, and turns each session into next-period doses from your own fertilizers. It is in active development. Join the list for updates and which platform launches first.</p>
+    <nav>
+      <a href="/#early-access">Get development updates</a>
+    </nav>
+    <p>Free to join. No spam; leave anytime.</p>
+    <p><a href="/#how-it-works">See how it works</a></p>
+  </header>
+</section>
+</main>
+<footer>
+  <section>
+    <p><strong>Ilaequor by Illucrum</strong></p>
+    <p>Tank-side dosing and testing for planted aquariums.</p>
+  </section>
+  <section>
+    <h5>Product</h5>
+    <ul>
+      <li><a href="/#how-it-works">How it works</a></li>
+      <li><a href="/faq">FAQ</a></li>
+      <li><a href="/facts">Dosing facts</a></li>
+    </ul>
+  </section>
+  <section>
+    <h5>Company</h5>
+    <ul>
+      <li><a href="/about">About</a></li>
+      <li><a href="https://illucrum.com">Illucrum</a></li>
+    </ul>
+  </section>
+  <section>
+    <h5>Legal</h5>
+    <ul>
+      <li><a href="/legal/privacy">Privacy</a></li>
+      <li><a href="/legal/terms">Terms</a></li>
+      <li><a href="#" data-consent-open-prefs>Manage cookies</a></li>
+    </ul>
+  </section>
+  <small>Â© Ilaequor by Illucrum 2026</small>
+</footer>
+
+<div class="ic-consent" data-consent-banner hidden aria-hidden="true">
+  <div class="ic-consent__panel">
+    <p class="ic-consent__eyebrow">Cookies</p>
+    <p class="ic-consent__title">We use a couple of cookies</p>
+    <p class="ic-consent__body">We use cookies that are necessary for the site to work, and (only if you agree) Google Analytics to understand how visitors use the site. You can change your choice any time from "Manage cookies" in the footer. See our <a href="/legal/privacy">privacy policy</a> for details.</p>
+    <div class="ic-consent__actions">
+      <button type="button" class="ic-consent__btn" data-consent-accept>Accept analytics</button>
+      <button type="button" class="ic-consent__btn-ghost" data-consent-reject>Necessary only</button>
+      <button type="button" class="ic-consent__btn-ghost" data-consent-open-prefs>Manage</button>
+    </div>
+    <div class="ic-consent__prefs" data-consent-prefs hidden>
+      <div class="ic-consent__pref">
+        <label class="ic-consent__pref-label" for="consent-necessary">Necessary</label>
+        <input class="ic-consent__toggle" type="checkbox" id="consent-necessary" checked disabled>
+        <p class="ic-consent__pref-desc">Required for the site to function. Always on.</p>
+      </div>
+      <div class="ic-consent__pref">
+        <label class="ic-consent__pref-label" for="consent-analytics">Analytics</label>
+        <input class="ic-consent__toggle" type="checkbox" id="consent-analytics" data-consent-toggle="analytics">
+        <p class="ic-consent__pref-desc">Helps us understand how visitors use the site (Google Analytics 4).</p>
+      </div>
+      <button type="button" class="ic-consent__btn" data-consent-save>Save preferences</button>
+    </div>
+  </div>
+</div>
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TVSCB94C" height="0" width="0"
+    style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+</body>
+</html>
